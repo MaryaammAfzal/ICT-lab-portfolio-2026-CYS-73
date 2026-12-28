@@ -23,3 +23,4 @@ Contains programming exercises and practical tasks completed using Snap.
 ## Purpose
 The purpose of this repository is to organise, maintain, and showcase my ICT lab work.
 
+This portfolio is maintained using Git and GitHub.
